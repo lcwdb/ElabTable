@@ -1,5 +1,5 @@
-appId: com.electron.app
-productName: elabtable-desktop
+appId: com.elabtable.desktop
+productName: ElabTable
 directories:
   buildResources: build
 files:
